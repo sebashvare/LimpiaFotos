@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Entornos conda
+.conda/
+
+# Fotos (no subir al repo)
+FOTOS_INICIALES/*
+FOTOS_SIN_FONDO/*
+!FOTOS_INICIALES/.gitkeep
+!FOTOS_SIN_FONDO/.gitkeep
+
+# Modelos descargados (muy grandes)
+*.onnx

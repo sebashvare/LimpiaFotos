@@ -1,0 +1,3 @@
+rembg[cpu]==2.0.75
+Pillow==12.2.0
+numpy==2.4.4
